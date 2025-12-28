@@ -1,0 +1,236 @@
+.code
+extern OrignalHidD_FlushQueue: QWORD
+FakeHidD_FlushQueue PROC
+	jmp  OrignalHidD_FlushQueue
+FakeHidD_FlushQueue ENDP
+
+extern OrignalHidD_FreePreparsedData: QWORD
+FakeHidD_FreePreparsedData PROC
+	jmp  OrignalHidD_FreePreparsedData
+FakeHidD_FreePreparsedData ENDP
+
+extern OrignalHidD_GetAttributes: QWORD
+FakeHidD_GetAttributes PROC
+	jmp  OrignalHidD_GetAttributes
+FakeHidD_GetAttributes ENDP
+
+extern OrignalHidD_GetConfiguration: QWORD
+FakeHidD_GetConfiguration PROC
+	jmp  OrignalHidD_GetConfiguration
+FakeHidD_GetConfiguration ENDP
+
+extern OrignalHidD_GetFeature: QWORD
+FakeHidD_GetFeature PROC
+	jmp  OrignalHidD_GetFeature
+FakeHidD_GetFeature ENDP
+
+extern OrignalHidD_GetHidGuid: QWORD
+FakeHidD_GetHidGuid PROC
+	jmp  OrignalHidD_GetHidGuid
+FakeHidD_GetHidGuid ENDP
+
+extern OrignalHidD_GetIndexedString: QWORD
+FakeHidD_GetIndexedString PROC
+	jmp  OrignalHidD_GetIndexedString
+FakeHidD_GetIndexedString ENDP
+
+extern OrignalHidD_GetInputReport: QWORD
+FakeHidD_GetInputReport PROC
+	jmp  OrignalHidD_GetInputReport
+FakeHidD_GetInputReport ENDP
+
+extern OrignalHidD_GetManufacturerString: QWORD
+FakeHidD_GetManufacturerString PROC
+	jmp  OrignalHidD_GetManufacturerString
+FakeHidD_GetManufacturerString ENDP
+
+extern OrignalHidD_GetMsGenreDescriptor: QWORD
+FakeHidD_GetMsGenreDescriptor PROC
+	jmp  OrignalHidD_GetMsGenreDescriptor
+FakeHidD_GetMsGenreDescriptor ENDP
+
+extern OrignalHidD_GetNumInputBuffers: QWORD
+FakeHidD_GetNumInputBuffers PROC
+	jmp  OrignalHidD_GetNumInputBuffers
+FakeHidD_GetNumInputBuffers ENDP
+
+extern OrignalHidD_GetPhysicalDescriptor: QWORD
+FakeHidD_GetPhysicalDescriptor PROC
+	jmp  OrignalHidD_GetPhysicalDescriptor
+FakeHidD_GetPhysicalDescriptor ENDP
+
+extern OrignalHidD_GetPreparsedData: QWORD
+FakeHidD_GetPreparsedData PROC
+	jmp  OrignalHidD_GetPreparsedData
+FakeHidD_GetPreparsedData ENDP
+
+extern OrignalHidD_GetProductString: QWORD
+FakeHidD_GetProductString PROC
+	jmp  OrignalHidD_GetProductString
+FakeHidD_GetProductString ENDP
+
+extern OrignalHidD_GetSerialNumberString: QWORD
+FakeHidD_GetSerialNumberString PROC
+	jmp  OrignalHidD_GetSerialNumberString
+FakeHidD_GetSerialNumberString ENDP
+
+extern OrignalHidD_Hello: QWORD
+FakeHidD_Hello PROC
+	jmp  OrignalHidD_Hello
+FakeHidD_Hello ENDP
+
+extern OrignalHidD_SetConfiguration: QWORD
+FakeHidD_SetConfiguration PROC
+	jmp  OrignalHidD_SetConfiguration
+FakeHidD_SetConfiguration ENDP
+
+extern OrignalHidD_SetFeature: QWORD
+FakeHidD_SetFeature PROC
+	jmp  OrignalHidD_SetFeature
+FakeHidD_SetFeature ENDP
+
+extern OrignalHidD_SetNumInputBuffers: QWORD
+FakeHidD_SetNumInputBuffers PROC
+	jmp  OrignalHidD_SetNumInputBuffers
+FakeHidD_SetNumInputBuffers ENDP
+
+extern OrignalHidD_SetOutputReport: QWORD
+FakeHidD_SetOutputReport PROC
+	jmp  OrignalHidD_SetOutputReport
+FakeHidD_SetOutputReport ENDP
+
+extern OrignalHidP_GetButtonArray: QWORD
+FakeHidP_GetButtonArray PROC
+	jmp  OrignalHidP_GetButtonArray
+FakeHidP_GetButtonArray ENDP
+
+extern OrignalHidP_GetButtonCaps: QWORD
+FakeHidP_GetButtonCaps PROC
+	jmp  OrignalHidP_GetButtonCaps
+FakeHidP_GetButtonCaps ENDP
+
+extern OrignalHidP_GetCaps: QWORD
+FakeHidP_GetCaps PROC
+	jmp  OrignalHidP_GetCaps
+FakeHidP_GetCaps ENDP
+
+extern OrignalHidP_GetData: QWORD
+FakeHidP_GetData PROC
+	jmp  OrignalHidP_GetData
+FakeHidP_GetData ENDP
+
+extern OrignalHidP_GetExtendedAttributes: QWORD
+FakeHidP_GetExtendedAttributes PROC
+	jmp  OrignalHidP_GetExtendedAttributes
+FakeHidP_GetExtendedAttributes ENDP
+
+extern OrignalHidP_GetLinkCollectionNodes: QWORD
+FakeHidP_GetLinkCollectionNodes PROC
+	jmp  OrignalHidP_GetLinkCollectionNodes
+FakeHidP_GetLinkCollectionNodes ENDP
+
+extern OrignalHidP_GetScaledUsageValue: QWORD
+FakeHidP_GetScaledUsageValue PROC
+	jmp  OrignalHidP_GetScaledUsageValue
+FakeHidP_GetScaledUsageValue ENDP
+
+extern OrignalHidP_GetSpecificButtonCaps: QWORD
+FakeHidP_GetSpecificButtonCaps PROC
+	jmp  OrignalHidP_GetSpecificButtonCaps
+FakeHidP_GetSpecificButtonCaps ENDP
+
+extern OrignalHidP_GetSpecificValueCaps: QWORD
+FakeHidP_GetSpecificValueCaps PROC
+	jmp  OrignalHidP_GetSpecificValueCaps
+FakeHidP_GetSpecificValueCaps ENDP
+
+extern OrignalHidP_GetUsageValue: QWORD
+FakeHidP_GetUsageValue PROC
+	jmp  OrignalHidP_GetUsageValue
+FakeHidP_GetUsageValue ENDP
+
+extern OrignalHidP_GetUsageValueArray: QWORD
+FakeHidP_GetUsageValueArray PROC
+	jmp  OrignalHidP_GetUsageValueArray
+FakeHidP_GetUsageValueArray ENDP
+
+extern OrignalHidP_GetUsages: QWORD
+FakeHidP_GetUsages PROC
+	jmp  OrignalHidP_GetUsages
+FakeHidP_GetUsages ENDP
+
+extern OrignalHidP_GetUsagesEx: QWORD
+FakeHidP_GetUsagesEx PROC
+	jmp  OrignalHidP_GetUsagesEx
+FakeHidP_GetUsagesEx ENDP
+
+extern OrignalHidP_GetValueCaps: QWORD
+FakeHidP_GetValueCaps PROC
+	jmp  OrignalHidP_GetValueCaps
+FakeHidP_GetValueCaps ENDP
+
+extern OrignalHidP_GetVersionInternal: QWORD
+FakeHidP_GetVersionInternal PROC
+	jmp  OrignalHidP_GetVersionInternal
+FakeHidP_GetVersionInternal ENDP
+
+extern OrignalHidP_InitializeReportForID: QWORD
+FakeHidP_InitializeReportForID PROC
+	jmp  OrignalHidP_InitializeReportForID
+FakeHidP_InitializeReportForID ENDP
+
+extern OrignalHidP_MaxDataListLength: QWORD
+FakeHidP_MaxDataListLength PROC
+	jmp  OrignalHidP_MaxDataListLength
+FakeHidP_MaxDataListLength ENDP
+
+extern OrignalHidP_MaxUsageListLength: QWORD
+FakeHidP_MaxUsageListLength PROC
+	jmp  OrignalHidP_MaxUsageListLength
+FakeHidP_MaxUsageListLength ENDP
+
+extern OrignalHidP_SetButtonArray: QWORD
+FakeHidP_SetButtonArray PROC
+	jmp  OrignalHidP_SetButtonArray
+FakeHidP_SetButtonArray ENDP
+
+extern OrignalHidP_SetData: QWORD
+FakeHidP_SetData PROC
+	jmp  OrignalHidP_SetData
+FakeHidP_SetData ENDP
+
+extern OrignalHidP_SetScaledUsageValue: QWORD
+FakeHidP_SetScaledUsageValue PROC
+	jmp  OrignalHidP_SetScaledUsageValue
+FakeHidP_SetScaledUsageValue ENDP
+
+extern OrignalHidP_SetUsageValue: QWORD
+FakeHidP_SetUsageValue PROC
+	jmp  OrignalHidP_SetUsageValue
+FakeHidP_SetUsageValue ENDP
+
+extern OrignalHidP_SetUsageValueArray: QWORD
+FakeHidP_SetUsageValueArray PROC
+	jmp  OrignalHidP_SetUsageValueArray
+FakeHidP_SetUsageValueArray ENDP
+
+extern OrignalHidP_SetUsages: QWORD
+FakeHidP_SetUsages PROC
+	jmp  OrignalHidP_SetUsages
+FakeHidP_SetUsages ENDP
+
+extern OrignalHidP_TranslateUsagesToI8042ScanCodes: QWORD
+FakeHidP_TranslateUsagesToI8042ScanCodes PROC
+	jmp  OrignalHidP_TranslateUsagesToI8042ScanCodes
+FakeHidP_TranslateUsagesToI8042ScanCodes ENDP
+
+extern OrignalHidP_UnsetUsages: QWORD
+FakeHidP_UnsetUsages PROC
+	jmp  OrignalHidP_UnsetUsages
+FakeHidP_UnsetUsages ENDP
+
+extern OrignalHidP_UsageListDifference: QWORD
+FakeHidP_UsageListDifference PROC
+	jmp  OrignalHidP_UsageListDifference
+FakeHidP_UsageListDifference ENDP
+end
